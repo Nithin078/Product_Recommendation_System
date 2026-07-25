@@ -1,0 +1,6 @@
+recommend
+recommend.exe
+*.o
+*.obj
+*.exe
+.DS_Store
